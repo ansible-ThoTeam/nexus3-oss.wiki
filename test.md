@@ -1,1 +1,1 @@
-[test](toto:pipo)
+[test](totoPipo)
