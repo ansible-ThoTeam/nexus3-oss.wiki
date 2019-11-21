@@ -15,7 +15,6 @@ nexus_scheduled_tasks:
     # [ schedule specific parameters - See doc by schedule type]
   - # [ ... Next task ... ]
 ```
-[toto](toto)
 
 # Task types and related settings.
 
