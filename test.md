@@ -1,1 +1,0 @@
-[test](taskType_admin-compactBlobStore)
