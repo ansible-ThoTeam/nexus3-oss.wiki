@@ -18,7 +18,7 @@ nexus_scheduled_tasks:
 
 # Task types and related settings.
 
-* [Admin - Compact blob store](Task-Type:-Admin---Compact-blob-store)
+* [Admin - Compact blob store](Task-Type:-Admin-|-Compact-blob-store)
 * [Admin - Delete orphaned API keys](Task-Type:-Admin-|-Delete-orphaned-API-keys)
 * [Admin - Execute script](Task-Type:-Admin-|-Execute-script)
 * [Admin - Export database for backup](Task-Type:-Admin-|-Export-database-for-backup)
