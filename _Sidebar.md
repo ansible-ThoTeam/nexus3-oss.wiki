@@ -1,1 +1,2 @@
-This is a custom sidebar
+* [Home](Home)
+  * [Scheduled tasks configuration](Scheduled-tasks-configuration)
