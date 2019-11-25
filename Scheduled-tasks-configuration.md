@@ -39,10 +39,10 @@ nexus_scheduled_tasks:
 
 # Schedule types and related settings.
 
-* [manual](Schedule type: manual)
-* [once](Schedule type: once)
-* [hourly](Schedule type: hourly)
-* [daily](Schedule type: daily)
-* [weekly](Schedule type: weekly)
-* [monthly](Schedule type: monthly)
-* [cron](Schedule type: cron)
+* [manual]([Schedule-Type]-manual)
+* [once]([Schedule-Type]-once)
+* [hourly]([Schedule-Type]-hourly)
+* [daily]([Schedule-Type]-daily)
+* [weekly]([Schedule-Type]-weekly)
+* [monthly]([Schedule-Type]-monthly)
+* [cron]([Schedule-Type]-cron)
