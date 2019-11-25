@@ -19,23 +19,23 @@ nexus_scheduled_tasks:
 # Task types and related settings.
 
 * [Admin - Compact blob store](TaskType_Admin-Compactblobstore)
-* [Admin-Delete orphaned API keys](TaskType_Admin-DeleteorphanedAPIkeys)
+* [Admin - Delete orphaned API keys](TaskType_Admin-DeleteorphanedAPIkeys)
 * [Admin - Execute script](TaskType_Admin-Executescript)
-* [Admin-Exportdatabase for backup](TaskType_Admin-Exportdatabaseforbackup)
+* [Admin - Exportdatabase for backup](TaskType_Admin-Exportdatabaseforbackup)
 * [Docker - Delete incomplete uploads](TaskType_Docker-Deleteincompleteuploads)
-* [Docker-Delete unused manifests and images](TaskType_Docker-Deleteunusedmanifestsandimages)
+* [Docker - Delete unused manifests and images](TaskType_Docker-Deleteunusedmanifestsandimages)
 * [Maven - Delete SNAPSHOT](TaskType_Maven-DeleteSNAPSHOT)
-* [Maven-Deleteunused SNAPSHOT](TaskType_Maven-DeleteunusedSNAPSHOT)
+* [Maven - Deleteunused SNAPSHOT](TaskType_Maven-DeleteunusedSNAPSHOT)
 * [Maven - Publish Maven indexer files](TaskType_Maven-PublishMavenindexerfiles)
-* [Maven- Unpublish Maven indexer files](TaskType_Maven-UnpublishMavenindexerfiles)
+* [Maven - Unpublish Maven indexer files](TaskType_Maven-UnpublishMavenindexerfiles)
 * [Repair - Rebuild Maven repository metadata (maven-metadata.xml)](TaskType_Repair-RebuildMavenrepositorymetadata)
-* [Repair-Rebuildrepositorybrowse](TaskType_Repair-Rebuildrepositorybrowse)
+* [Repair - Rebuildrepositorybrowse](TaskType_Repair-Rebuildrepositorybrowse)
 * [Repair - Rebuild repository search](TaskType_Repair-Rebuildrepositorysearch)
-* [Repair-Rebuild Yum repository metadata (repodata)](TaskType_Repair-RebuildYumrepositorymetadata)
+* [Repair - Rebuild Yum repository metadata (repodata)](TaskType_Repair-RebuildYumrepositorymetadata)
 * [Repair - Reconcile component database from blob store](TaskType_Repair-Reconcilecomponentdatabasefromblobstore)
 * [Repair - Reconcile date metadata from blob store](TaskType_Repair-Reconciledatemetadatafromblobstore)
-* [Repair - Reconcile npm /-/v1/search metadata](TaskType_Repair-Reconcile npm /-/v1/searchmetadata)
-* [Repository-Deleteunused components](TaskType_Repository-Deleteunusedcomponents)
+* [Repair - Reconcile npm /-/v1/search metadata](TaskType_Repair-ReconcileNpm/-/v1/searchmetadata)
+* [Repository - Delete unused components](TaskType_Repository-Deleteunusedcomponents)
 
 # Schedule types and related settings.
 
