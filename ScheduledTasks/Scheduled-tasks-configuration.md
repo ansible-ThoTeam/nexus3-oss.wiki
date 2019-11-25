@@ -34,7 +34,7 @@ nexus_scheduled_tasks:
 * [Repair - Rebuild Yum repository metadata (repodata)]([Task-Type]-Repair-|-Rebuild-Yum-repository-metadata-(repodata))
 * [Repair - Reconcile component database from blob store]([Task-Type]-Repair-|-Reconcile-component-database-from-blob-store)
 * [Repair - Reconcile date metadata from blob store]([Task-Type]-Repair-|-Reconcile-date-metadata-from-blob-store)
-* [Repair - Reconcile npm /-/v1/search metadata]([Task-Type]-Repair-|-Reconcile-npm-/-/v1/search-metadata)
+* [Repair - Reconcile npm /-/v1/search metadata]([Task-Type]-Repair-|-Reconcile-npm-search-metadata)
 * [Repository - Delete unused components]([Task-Type]-Repository-|-Delete-unused-components)
 
 # Schedule types and related settings.
