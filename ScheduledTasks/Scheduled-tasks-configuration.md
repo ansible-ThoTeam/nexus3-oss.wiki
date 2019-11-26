@@ -1,5 +1,23 @@
 The Nexus scheduled task configuration for the role is declared in the `nexus_scheduled_tasks` list variable.
 
+# General declaration example
+This is what a general task declaration looks like. See below for common parameters desccriptions and example
+for each task types and schedule types.
+```yaml
+nexus_scheduled_tasks:
+  - name: Mandatory name of the scheduled task
+    typeId: Mandatory internal nexus identifier for the type of task
+    enabled: Optionnal task enable flag - defaults to true
+    task_alert_email: Optional email for task fail alerts - defaults to empty
+    taskProperties:
+      # [ Hashmap - See doc by typeId ]
+    booleanTaskProperties:
+      # [ Hashmap - See doc by typeId ]
+    schedule_type: Optionnal schecule type - defaults to cron
+    # [ schedule specific parameters - See doc by schedule type]
+  - # [ ... Next task ... ]
+```
+
 # Common parameters description
 The following parameters are common to all tasks
 ```yaml
@@ -36,23 +54,6 @@ schedule_type:
   description: Identifier of the schedule type
   default: cron
   mandatory: false  # Need to define a `cron` value if using this default
-```
-
-# General form example
-This is what a general task declaration looks like. See below for example for each task types and schedule types.
-```yaml
-nexus_scheduled_tasks:
-  - name: Mandatory name of the scheduled task
-    typeId: Mandatory internal nexus identifier for the type of task
-    enabled: Optionnal task enable flag - defaults to true
-    task_alert_email: Optional email for task fail alerts - defaults to empty
-    taskProperties:
-      # [ Hashmap - See doc by typeId ]
-    booleanTaskProperties:
-      # [ Hashmap - See doc by typeId ]
-    schedule_type: Optionnal schecule type - defaults to cron
-    # [ schedule specific parameters - See doc by schedule type]
-  - # [ ... Next task ... ]
 ```
 
 # Task types and related settings.
